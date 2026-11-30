@@ -46,6 +46,7 @@ export const services = [
     title: 'Security Cameras',
     desc: 'Indoor and outdoor HD and 2K cameras with night vision, motion zones and person detection. Watch live or review clips from the WHSS app.',
     points: ['Night vision up to 30 m', 'Weatherproof outdoor models', 'Smart person & vehicle alerts'],
+    imgName: 'service-cameras.jpg',
     img: 'https://readdy.ai/api/search-image?query=Modern%20white%20outdoor%20security%20camera%20mounted%20on%20the%20exterior%20wall%20of%20a%20contemporary%20suburban%20home%2C%20soft%20daylight%2C%20clean%20light%20blue%20sky%20background%2C%20professional%20product%20photography%2C%20sharp%20detail&width=900&height=640&seq=whss-svc-cam&orientation=landscape',
   },
   {
@@ -54,6 +55,7 @@ export const services = [
     title: 'Smart Alarm Systems',
     desc: 'A connected alarm hub with entry sensors, motion detectors and a touchscreen keypad. Arm or disarm anywhere and get instant notifications.',
     points: ['Cellular + Wi-Fi backup', 'Pet-friendly motion sensors', 'Arm/disarm from your phone'],
+    imgName: 'service-alarms.jpg',
     img: 'https://readdy.ai/api/search-image?query=Sleek%20white%20smart%20home%20alarm%20touchscreen%20keypad%20mounted%20on%20a%20bright%20hallway%20wall%20near%20front%20door%2C%20soft%20natural%20light%2C%20minimal%20light%20grey%20background%2C%20professional%20interior%20photography&width=900&height=640&seq=whss-svc-alarm&orientation=landscape',
   },
   {
@@ -62,6 +64,7 @@ export const services = [
     title: 'Smart Locks',
     desc: 'Keyless entry with PIN codes, fingerprint and app access. Share temporary codes with family, cleaners or contractors.',
     points: ['Auto-lock & activity log', 'Temporary guest codes', 'Works with your alarm'],
+    imgName: 'service-locks.jpg',
     img: 'https://readdy.ai/api/search-image?query=Close%20up%20of%20a%20modern%20matte%20black%20smart%20keypad%20door%20lock%20on%20a%20white%20front%20door%20of%20a%20contemporary%20house%2C%20soft%20daylight%2C%20clean%20minimal%20background%2C%20professional%20product%20photography&width=900&height=640&seq=whss-svc-lock&orientation=landscape',
   },
   {
@@ -70,6 +73,7 @@ export const services = [
     title: '24/7 Professional Monitoring',
     desc: 'Our Windsor monitoring centre watches over your home day and night, verifying alarms and dispatching emergency services when needed.',
     points: ['Average 30-second response', 'Police, fire & medical dispatch', 'Verified video alarms'],
+    imgName: 'service-monitoring.jpg',
     img: 'https://readdy.ai/api/search-image?query=Professional%20security%20monitoring%20centre%20with%20operators%20wearing%20headsets%20in%20front%20of%20multiple%20screens%20showing%20camera%20feeds%2C%20calm%20navy%20blue%20lighting%2C%20clean%20modern%20office%2C%20corporate%20photography&width=900&height=640&seq=whss-svc-mon&orientation=landscape',
   },
   {
@@ -78,6 +82,7 @@ export const services = [
     title: 'Installation & Maintenance',
     desc: 'Certified technicians install, configure and test your system, then return for annual check-ups, battery replacements and upgrades.',
     points: ['Same-week installation', 'Annual system health check', 'Lifetime equipment support'],
+    imgName: 'service-installation.jpg',
     img: 'https://readdy.ai/api/search-image?query=Friendly%20professional%20security%20technician%20in%20navy%20uniform%20installing%20a%20white%20security%20sensor%20on%20a%20window%20frame%20inside%20a%20bright%20modern%20home%2C%20soft%20daylight%2C%20clean%20background%2C%20corporate%20photography&width=900&height=640&seq=whss-svc-install&orientation=landscape',
   },
 ];

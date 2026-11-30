@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Layout from '@/components/feature/Layout';
+import SiteImage from '@/components/base/SiteImage';
 import { services } from '@/mocks/siteContent';
 
 const journeySteps = [
@@ -13,8 +14,8 @@ const journeySteps = [
 export default function Home() {
   return (
     <Layout>
-      <section className="relative min-h-[560px] md:h-[min(100vh,720px)] flex items-center overflow-hidden">
-        <img src="https://readdy.ai/api/search-image?query=Beautiful%20modern%20two%20storey%20suburban%20family%20home%20at%20dusk%20with%20warm%20interior%20lights%2C%20discreet%20white%20security%20camera%20on%20the%20facade%2C%20deep%20navy%20blue%20evening%20sky%2C%20calm%20and%20safe%20atmosphere%2C%20professional%20architectural%20photography&width=1920&height=1080&seq=whss-hero&orientation=landscape" alt="Secure modern family home at dusk protected by WHSS" title="WHSS home security" className="absolute inset-0 w-full h-full object-cover object-top" />
+      <section className="relative min-h-[560px] md:h-[min(100vh,720px)] flex items-center overflow-hidden bg-primary-950">
+        <SiteImage name="hero-home.jpg" fallbackSrc="https://readdy.ai/api/search-image?query=Beautiful%20modern%20two%20storey%20suburban%20family%20home%20at%20dusk%20with%20warm%20interior%20lights%2C%20discreet%20white%20security%20camera%20on%20the%20facade%2C%20deep%20navy%20blue%20evening%20sky%2C%20calm%20and%20safe%20atmosphere%2C%20professional%20architectural%20photography&width=1920&height=1080&seq=whss-hero&orientation=landscape" alt="Secure modern family home at dusk protected by WHSS" title="WHSS home security" className="absolute inset-0 w-full h-full object-cover object-top" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary-950/95 via-primary-900/80 to-primary-900/20" />
         <div className="relative w-full max-w-7xl mx-auto px-4 md:px-6">
           <div className="max-w-2xl text-background-50">

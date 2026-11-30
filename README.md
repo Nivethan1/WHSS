@@ -54,6 +54,10 @@ One-time setup in **GitHub → Settings → Pages**:
 
 Notes:
 
+- The site's photos are stored with the site itself. During deployment the workflow downloads each
+  photo into `public/images/` before the build, so the published site serves them from its own
+  address instead of depending on another server. If a download fails, that page falls back to the
+  remote copy and the workflow shows a warning.
 - GitHub Pages on a free account requires a **public** repository. The publishable backend key is
   therefore visible in the built files. That key is designed to be public, and database row level
   security still restricts what it can read or write.

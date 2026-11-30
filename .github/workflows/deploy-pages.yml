@@ -52,6 +52,27 @@ jobs:
             echo "BASE_PATH=/$REPO/" >> "$GITHUB_ENV"
           fi
 
+      - name: Store site photos with the site
+        run: |
+          mkdir -p public/images
+          fetch_photo() {
+            url="$1"
+            out="public/images/$2"
+            if curl -fsSL --retry 3 --retry-delay 2 --max-time 90 -H "Accept: image/*" "$url" -o "$out" && [ -s "$out" ]; then
+              echo "Saved $2 ($(wc -c < "$out") bytes)"
+            else
+              rm -f "$out"
+              echo "::warning::Could not store $2 - the page will fall back to the remote copy."
+            fi
+          }
+          fetch_photo "https://readdy.ai/api/search-image?query=Beautiful%20modern%20two%20storey%20suburban%20family%20home%20at%20dusk%20with%20warm%20interior%20lights%2C%20discreet%20white%20security%20camera%20on%20the%20facade%2C%20deep%20navy%20blue%20evening%20sky%2C%20calm%20and%20safe%20atmosphere%2C%20professional%20architectural%20photography&width=1920&height=1080&seq=whss-hero&orientation=landscape" "hero-home.jpg"
+          fetch_photo "https://readdy.ai/api/search-image?query=Modern%20white%20outdoor%20security%20camera%20mounted%20on%20the%20exterior%20wall%20of%20a%20contemporary%20suburban%20home%2C%20soft%20daylight%2C%20clean%20light%20blue%20sky%20background%2C%20professional%20product%20photography%2C%20sharp%20detail&width=900&height=640&seq=whss-svc-cam&orientation=landscape" "service-cameras.jpg"
+          fetch_photo "https://readdy.ai/api/search-image?query=Sleek%20white%20smart%20home%20alarm%20touchscreen%20keypad%20mounted%20on%20a%20bright%20hallway%20wall%20near%20front%20door%2C%20soft%20natural%20light%2C%20minimal%20light%20grey%20background%2C%20professional%20interior%20photography&width=900&height=640&seq=whss-svc-alarm&orientation=landscape" "service-alarms.jpg"
+          fetch_photo "https://readdy.ai/api/search-image?query=Close%20up%20of%20a%20modern%20matte%20black%20smart%20keypad%20door%20lock%20on%20a%20white%20front%20door%20of%20a%20contemporary%20house%2C%20soft%20daylight%2C%20clean%20minimal%20background%2C%20professional%20product%20photography&width=900&height=640&seq=whss-svc-lock&orientation=landscape" "service-locks.jpg"
+          fetch_photo "https://readdy.ai/api/search-image?query=Professional%20security%20monitoring%20centre%20with%20operators%20wearing%20headsets%20in%20front%20of%20multiple%20screens%20showing%20camera%20feeds%2C%20calm%20navy%20blue%20lighting%2C%20clean%20modern%20office%2C%20corporate%20photography&width=900&height=640&seq=whss-svc-mon&orientation=landscape" "service-monitoring.jpg"
+          fetch_photo "https://readdy.ai/api/search-image?query=Friendly%20professional%20security%20technician%20in%20navy%20uniform%20installing%20a%20white%20security%20sensor%20on%20a%20window%20frame%20inside%20a%20bright%20modern%20home%2C%20soft%20daylight%2C%20clean%20background%2C%20corporate%20photography&width=900&height=640&seq=whss-svc-install&orientation=landscape" "service-installation.jpg"
+          ls -la public/images
+
       - name: Build site
         run: npm run build
 

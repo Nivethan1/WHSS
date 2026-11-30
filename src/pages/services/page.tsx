@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import Layout from '@/components/feature/Layout';
 import PageHeader from '@/components/base/PageHeader';
+import SiteImage from '@/components/base/SiteImage';
 import { services } from '@/mocks/siteContent';
 
 export default function Services() {
@@ -17,8 +18,8 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 py-14 space-y-14 md:space-y-20">
         {services.map((s, i) => (
           <section key={s.id} id={s.id} className={`scroll-mt-24 flex flex-col gap-8 items-center ${i % 2 ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
-            <div className="w-full lg:w-1/2 h-64 md:h-80 rounded-2xl overflow-hidden shadow-lg">
-              <img src={s.img} alt={`${s.title} by WHSS`} title={`${s.title} - WHSS home security`} className="w-full h-full object-cover object-top" />
+            <div className="w-full lg:w-1/2 h-64 md:h-80 rounded-2xl overflow-hidden shadow-lg bg-secondary-100">
+              <SiteImage name={s.imgName} fallbackSrc={s.img} alt={`${s.title} by WHSS`} title={`${s.title} - WHSS home security`} className="w-full h-full object-cover object-top" />
             </div>
             <div className="w-full lg:w-1/2">
               <span className="w-12 h-12 flex items-center justify-center rounded-lg bg-accent-100 text-accent-700 mb-4"><i className={`${s.icon} text-2xl`} /></span>
